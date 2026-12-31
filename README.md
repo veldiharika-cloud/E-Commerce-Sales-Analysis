@@ -64,3 +64,17 @@ Created a four-page report covering:
 
 ## Conclusion
 This project demonstrates an end-to-end data analysis workflow, from data cleaning and exploration to SQL-based analysis and interactive Power BI reporting.
+
+## Dashboard Screenshots
+
+### 1. Business Overview
+![Business Overview](Screenshots/Business-Overview.png)
+
+### 2. Product & Customer Analysis
+![Product & Customer Analysis](Screenshots/Product-Customer-Analysis.png)
+
+### 3. Payment & Review Analysis
+![Payment & Review Analysis](Screenshots/Payment-Review-Analysis.png)
+
+### 4. Key Business Insights
+![Key Business Insights](Screenshots/Key-Business-Insights.png)
